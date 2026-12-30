@@ -38,7 +38,7 @@ working, and lb-phone and YSeries players can bring their numbers, chats and pho
 ## Activity
 
 <!-- numbers:start -->
-76,367 downloads and 1,242 stars across 42 resources, and 1,339 commits in the last year.
+76,527 downloads and 1,244 stars across 42 resources, and 1,339 commits in the last year.
 <!-- numbers:end -->
 
 ### Stars
